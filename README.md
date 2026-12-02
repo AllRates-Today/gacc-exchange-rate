@@ -32,35 +32,35 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-01 by General Administration of Customs of China (GACC) — 25 rates. Updated 2026-11-25.</summary>
+<summary>Table as text: published 2026-12-01 by General Administration of Customs of China (GACC) — 25 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | CNY | customs | 4.6936 |
-| CAD | CNY | customs | 4.7596 |
-| CHF | CNY | customs | 8.1167 |
-| CNY | AED | customs | 0.54863 |
-| CNY | DKK | customs | 0.994 |
-| CNY | HUF | customs | 48.3768 |
-| CNY | KRW | customs | 198.23 |
-| CNY | MOP | customs | 1.2036 |
-| CNY | MXN | customs | 2.7465 |
-| CNY | MYR | customs | 0.60875 |
-| CNY | NOK | customs | 1.4057 |
-| CNY | PLN | customs | 0.58006 |
-| CNY | RUB | customs | 12.3599 |
-| CNY | SAR | customs | 0.56031 |
-| CNY | SEK | customs | 1.4799 |
-| CNY | THB | customs | 5.0267 |
-| CNY | TRY | customs | 7.40254 |
-| CNY | ZAR | customs | 2.4462 |
-| EUR | CNY | customs | 7.5197 |
-| GBP | CNY | customs | 8.9562 |
-| HKD | CNY | customs | 0.85619 |
-| JPY | CNY | customs | 0.042354 |
-| NZD | CNY | customs | 3.8007 |
-| SGD | CNY | customs | 5.2431 |
-| USD | CNY | customs | 6.7192 |
+| AUD | CNY | customs | 4.5069 |
+| CAD | CNY | customs | 4.6756 |
+| CHF | CNY | customs | 7.9553 |
+| CNY | AED | customs | 0.54935 |
+| CNY | DKK | customs | 1.0164 |
+| CNY | HUF | customs | 49.7726 |
+| CNY | KRW | customs | 199.56 |
+| CNY | MOP | customs | 1.205 |
+| CNY | MXN | customs | 2.7486 |
+| CNY | MYR | customs | 0.6113 |
+| CNY | NOK | customs | 1.4397 |
+| CNY | PLN | customs | 0.59755 |
+| CNY | RUB | customs | 12.3188 |
+| CNY | SAR | customs | 0.56118 |
+| CNY | SEK | customs | 1.5142 |
+| CNY | THB | customs | 5.0617 |
+| CNY | TRY | customs | 7.53812 |
+| CNY | ZAR | customs | 2.528 |
+| EUR | CNY | customs | 7.3525 |
+| GBP | CNY | customs | 8.8337 |
+| HKD | CNY | customs | 0.85544 |
+| JPY | CNY | customs | 0.041951 |
+| NZD | CNY | customs | 3.6754 |
+| SGD | CNY | customs | 5.1938 |
+| USD | CNY | customs | 6.7118 |
 
 </details>
 
